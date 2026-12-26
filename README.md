@@ -19,6 +19,7 @@ Silakan tambahkan nama teman, rekan atau diri sendiri untuk komunitas yang lebih
 - [Lampung](#lampung)
 - [Malang](#malang)
 - [Medan](#medan)
+- [Online](#online)
 - [Palembang](#palembang)
 - [Semarang](#semarang)
 - [Sidoarjo](#sidoarjo)
@@ -528,6 +529,19 @@ Bersedia diundang keluar daerah domisili: ✅ \
 Akomodasi: ❌ \
 https://twitter.com/agusmistiawan_
 
+
+### Online
+
+<img src="https://mudiadamz.github.io/photo.png" height="168px" width="168px" align="left" alt="Adam Mudianto" />
+
+**Adam Mudianto**\
+Topics: memimpin build software dan game, batas izin AI agent, program yang membaca chat orang Indonesia \
+Jabatan: Developer lead \
+Domisili: Indonesia (online saja) \
+Bersedia diundang keluar daerah domisili: ❌ \
+Akomodasi: tidak perlu, online \
+https://mudiadamz.github.io/speaking/ \
+https://www.threads.com/@adm.uiux
 
 ### Palembang
 
